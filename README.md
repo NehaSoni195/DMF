@@ -1,50 +1,60 @@
-# Welcome to your Expo app 👋
+Fetal Movement Tracker App
+Overview
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+This app allows users to track fetal movements during pregnancy and view previously saved sessions. It has three main screens: Home, Counter, and an Information Sheet.
 
-## Get started
+Screens & Functionality
 
-1. Install dependencies
+1. Home Screen
 
-   ```bash
-   npm install
-   ```
+Displays a list of all previously saved fetal movement tracking sessions.
 
-2. Start the app
+Requirements Implemented:
 
-   ```bash
-   npx expo start
-   ```
+Shows past records including:
 
-In the output, you'll find options to open the app in a
+Date of session
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+Time taken to record 10 kicks (in minutes)
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+Records are stored in local storage
 
-## Get a fresh project
+List persists even after the app restarts
 
-When you're ready, run:
+The bookmarking feature (e.g., for articles) is static.
 
-```bash
-npm run reset-project
-```
+2. Counter Screen
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+Used to track fetal movements.
 
-## Learn more
+Requirements Implemented:
 
-To learn more about developing your project with Expo, look at the following resources:
+Timer starts at 00:00
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+User actions:
 
-## Join the community
+Save the session: Adds the session to local storage
 
-Join our community of developers creating universal apps.
+Go back without saving: Discards the current session
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Saved sessions appear on the Home Screen automatically.
+
+3. Information Sheet (“i” Button)
+
+An information icon in the UI.
+
+Requirements Implemented:
+
+Opens a bottom sheet or modal on tap
+
+Displays bullet points explaining how to track fetal movements
+
+Content matches the text provided in the Figma file
+
+Local Data Storage
+
+Each session is saved as a structured entry in local storage.
+
+On app startup, all sessions are loaded, sorted by date/time.
+
+Data is serialized for saving and parsed when retrieved.
