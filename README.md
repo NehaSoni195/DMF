@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Fetal Movement Tracker App
 Overview
 
@@ -58,3 +59,6 @@ Each session is saved as a structured entry in local storage.
 On app startup, all sessions are loaded, sorted by date/time.
 
 Data is serialized for saving and parsed when retrieved.
+=======
+# DMF
+>>>>>>> 0f1407fd4e59692d0634732e43025ab0cd360435
